@@ -13,7 +13,7 @@ import lombok.Setter;
 public class UrlLongerRequestType {
     public String shortUrl;
 
-    public String getShortUrl() {
-        return shortUrl;
-    }
+//    public String getShortUrl() {
+//        return shortUrl;
+//    }
 }

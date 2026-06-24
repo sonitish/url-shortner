@@ -1,8 +1,10 @@
 urlshortner/urlshortner/types/UrlShortnerRequestType.class
+urlshortner/urlshortner/AppEnv.class
 urlshortner/urlshortner/controller/UrlShortner.class
 urlshortner/urlshortner/types/UrlLongerRequestType.class
 urlshortner/urlshortner/entity/UrlShortnerEntity.class
 urlshortner/urlshortner/service/LongUrlToShortUrl.class
 urlshortner/urlshortner/repository/UrlShortnerRepository.class
+urlshortner/urlshortner/LoadEnv.class
 urlshortner/urlshortner/UrlshortnerApplication.class
 urlshortner/urlshortner/service/ShortUrlToLongUrlService.class

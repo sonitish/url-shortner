@@ -7,6 +7,8 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class UrlshortnerApplication {
 
 	public static void main(String[] args) {
+		AppEnv appEnv = LoadEnv.loadEnv();
+		System.out.println("EnvLoaded:= " + appEnv);
 		SpringApplication.run(UrlshortnerApplication.class, args);
 	}
 

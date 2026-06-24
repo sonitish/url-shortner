@@ -31,7 +31,7 @@ public class LongUrlToShortUrl {
         dbEntity.setShortUrl(hashedValue);
         UrlShortnerEntity updatedDbEntity = urlShortnerRepository.save(dbEntity);
         System.out.println("UpdatedDb:= "+ updatedDbEntity);
-        return "for now  ok";
+        return hashedValue;
 
     }
 
